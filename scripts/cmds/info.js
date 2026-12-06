@@ -15,15 +15,15 @@ module.exports = {
   },
 
   onStart: async function ({ message }) {
-    const authorName = "ST | Sheikh Tamim";
-    const ownAge = "⫷ 21 Years Old ⫸";
-    const messenger = "m.me/sheikhtamimlover";
-    const authorFB = "https://facebook.com/sheikhtamimlover";
-    const authorNumber = "+88017XXXXXXX";
+    const authorName = "ヾ. ටිeth ぐさ";
+    const ownAge = "⫷ 17 Years Old ⫸";
+    const messenger = "";
+    const authorFB = "https://www.facebook.com/profile.php?id=61597040247457";
+    const authorNumber = "+2439XXXXXXX";
     const Status = "⫷ 💫 Keep Calm & Code On 💫 ⫸";
 
     const urls = [
-      "https://i.ibb.co.com/B52s0L6G/2a3b08a991cb.jpg"
+      "https://i.imgur.com/h0itHst.jpeg"
     ];
     const link = urls[Math.floor(Math.random() * urls.length)];
 
